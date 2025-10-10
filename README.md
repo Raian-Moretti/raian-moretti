@@ -6,17 +6,17 @@
 ---
 
 <a><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&duration=2000&pause=999999999&color=670000&center=true&vCenter=true&width=1000&lines=const-string+v0%2C+%22AboutMe%22" alt="Typing SVG" /></a>
-<a><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&size=15&duration=5000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=Researcher+in+adversarial+security+and+reverse+engineering" alt="Typing SVG" /></a>
-<a><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&size=15&duration=6000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=Mobile+pentesting+and+software+patching" alt="Typing SVG" /></a>
-<a><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&size=15&duration=7000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=Regular+participant+in+CTFs" alt="Typing SVG" /></a>
-<a><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&size=15&duration=11000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=Generative+AI+to+craft+fake+identities+and+deepfakes+for+evasion+tests" alt="Typing SVG" /></a>
+<a><img src="https://readme-typing-svg.demolab.com?font=Smooch+Sans&size=24&duration=5000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=Researcher+in+adversarial+security+and+reverse+engineering" alt="Typing SVG" /></a>
+<a><img src="https://readme-typing-svg.demolab.com?font=Smooch+Sans&size=24&duration=6000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=Mobile+pentesting+and+software+patching" alt="Typing SVG" /></a>
+<a><img src="https://readme-typing-svg.demolab.com?font=Smooch+Sans&size=24&duration=7000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=Regular+participant+in+CTFs" alt="Typing SVG" /></a>
+<a><img src="https://readme-typing-svg.demolab.com?font=Smooch+Sans&size=24&duration=11000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=Generative+AI+to+craft+fake+identities+and+deepfakes+for+evasion+tests" alt="Typing SVG" /></a>
 
 
 ---
 
 <a><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&duration=9000&pause=999999999&color=670000&center=true&vCenter=true&width=1000&lines=const-string+v1%2C+%22FeaturedProjects%22" alt="Typing SVG" /></a>
-<a href="https://journals-sol.sbc.org.br/index.php/jisa/article/view/5017/3223"><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&size=15&duration=11000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=[PDF]+%F0%9F%93%84+Intrusion+detection+in+vehicular+networks+using+machine+learning" alt="Typing SVG" /></a>
-<a href="https://www.instagram.com/vespas.utfpr/"><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&size=15&duration=13000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=CTF+Player+%40VESPAS" alt="Typing SVG" /></a>
+<a href="https://journals-sol.sbc.org.br/index.php/jisa/article/view/5017/3223"><img src="https://readme-typing-svg.demolab.com?font=Smooch+Sans&size=24&duration=11000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=[PDF]+%F0%9F%93%84+Intrusion+detection+in+vehicular+networks+using+machine+learning" alt="Typing SVG" /></a>
+<a href="https://www.instagram.com/vespas.utfpr/"><img src="https://readme-typing-svg.demolab.com?font=Smooch+Sans&size=24&duration=13000&pause=999999999&color=CACACA&center=true&vCenter=true&width=1000&lines=CTF+Player+%40VESPAS" alt="Typing SVG" /></a>
 
 ---
 
