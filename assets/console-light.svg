@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500" role="img" aria-label="Raian Moretti (0xf0rg) — Decompiled Operator Console">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(181, 69, 38, 0.045)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="30%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#b54526" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#b54526" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frameClip">
+      <rect x="0.5" y="0.5" width="979" height="499" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .cursor { animation: blink 1.15s steps(1) infinite; }
+    .live-dot { animation: pulse 2.2s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Base surfaces -->
+    <rect width="980" height="500" fill="#f6f2ea"/>
+    <rect width="590" height="500" fill="url(#grid)"/>
+    <rect width="590" height="500" fill="url(#glow)"/>
+
+    <!-- Right Inspector Panel Surface -->
+    <rect x="590" y="38" width="390" height="428" fill="#eee8dc"/>
+
+    <!-- Top Chrome Bar -->
+    <rect width="980" height="38" fill="#ebe4d6"/>
+    <line x1="0" y1="38.5" x2="980" y2="38.5" stroke="#d6ccb9" stroke-width="1"/>
+
+    <!-- Window title & telemetry -->
+    <circle cx="22" cy="19" r="4" fill="#b54526" class="live-dot"/>
+    <text x="36" y="23" font-size="12" font-weight="600" fill="#171411" letter-spacing="0.8">RAIAN MORETTI</text>
+    <text x="150" y="23" font-size="12" fill="#b54526" font-weight="600">//</text>
+    <text x="172" y="23" font-size="12" fill="#64594c">0xf0rg.dex</text>
+
+    <text x="960" y="23" font-size="11" fill="#8a7e6e" text-anchor="end" letter-spacing="1.2">CURITIBA, BR  ·  OFFENSIVE SECURITY  ·  THM TOP 2%</text>
+
+    <!-- Pane dividers -->
+    <line x1="66.5" y1="38" x2="66.5" y2="466" stroke="#dfd6c5" stroke-width="1"/>
+    <line x1="590.5" y1="38" x2="590.5" y2="466" stroke="#d6ccb9" stroke-width="1"/>
+
+    <!-- Left Pane: Disassembly -->
+    <text x="20" y="78.0" font-size="11.5" fill="#8a7e6e">0x0000</text><text x="78" y="78.0" font-size="12" xml:space="preserve"><tspan fill="#867a6a">; you can't stop us all... after all, we're all alike.</tspan></text>
+    <text x="20" y="100.5" font-size="11.5" fill="#8a7e6e">0x0010</text>
+    <text x="20" y="123.0" font-size="11.5" fill="#8a7e6e">0x0020</text><text x="78" y="123.0" font-size="12" xml:space="preserve"><tspan fill="#b54526">.class</tspan> <tspan fill="#64594c">public final</tspan> <tspan fill="#8c6212">Lraian/Moretti;</tspan></text>
+    <text x="20" y="145.5" font-size="11.5" fill="#8a7e6e">0x0030</text><text x="78" y="145.5" font-size="12" xml:space="preserve"><tspan fill="#b54526">.super</tspan> <tspan fill="#8c6212">Loffensive/SeniorPentester;</tspan></text>
+    <text x="20" y="168.0" font-size="11.5" fill="#8a7e6e">0x0040</text><text x="78" y="168.0" font-size="12" xml:space="preserve"><tspan fill="#b54526">.source</tspan> <tspan fill="#26201a">"0xf0rg.dex"</tspan></text>
+    <text x="20" y="190.5" font-size="11.5" fill="#8a7e6e">0x0050</text>
+    <text x="20" y="213.0" font-size="11.5" fill="#8a7e6e">0x0060</text><text x="78" y="213.0" font-size="12" xml:space="preserve"><tspan fill="#b54526">.method</tspan> <tspan fill="#64594c">public</tspan> <tspan fill="#171411" font-weight="600">execute</tspan><tspan fill="#64594c">()V</tspan></text>
+    <text x="20" y="235.5" font-size="11.5" fill="#8a7e6e">0x0070</text><text x="78" y="235.5" font-size="12" xml:space="preserve">    <tspan fill="#b54526">.locals</tspan> <tspan fill="#1e7a72">4</tspan></text>
+    <text x="20" y="258.0" font-size="11.5" fill="#8a7e6e">0x0080</text>
+    <text x="20" y="280.5" font-size="11.5" fill="#8a7e6e">0x0090</text><text x="78" y="280.5" font-size="12" xml:space="preserve">    <tspan fill="#b54526">const-string</tspan> <tspan fill="#1e7a72">v0</tspan><tspan fill="#64594c">,</tspan> <tspan fill="#26201a">"Web, API &amp; Android Pentesting"</tspan></text>
+    <text x="20" y="303.0" font-size="11.5" fill="#8a7e6e">0x00A0</text><text x="78" y="303.0" font-size="12" xml:space="preserve">    <tspan fill="#b54526">const-string</tspan> <tspan fill="#1e7a72">v1</tspan><tspan fill="#64594c">,</tspan> <tspan fill="#26201a">"Active Directory, Cloud &amp; Red Team Infra"</tspan></text>
+    <text x="20" y="325.5" font-size="11.5" fill="#8a7e6e">0x00B0</text><text x="78" y="325.5" font-size="12" xml:space="preserve">    <tspan fill="#b54526">const-string</tspan> <tspan fill="#1e7a72">v2</tspan><tspan fill="#64594c">,</tspan> <tspan fill="#26201a">"APK Reverse Engineering &amp; Patching"</tspan></text>
+    <text x="20" y="348.0" font-size="11.5" fill="#8a7e6e">0x00C0</text><text x="78" y="348.0" font-size="12" xml:space="preserve">    <tspan fill="#b54526">const-string</tspan> <tspan fill="#1e7a72">v3</tspan><tspan fill="#64594c">,</tspan> <tspan fill="#26201a">"Generative AI &amp; Deepfake Evasion"</tspan></text>
+    <text x="20" y="370.5" font-size="11.5" fill="#8a7e6e">0x00D0</text>
+    <rect x="1" y="378.0" width="588" height="21" fill="rgba(181, 69, 38, 0.11)"/><rect x="1" y="378.0" width="2.5" height="21" fill="#b54526"/><text x="20" y="393.0" font-size="11.5" fill="#b54526">0x00E0</text><text x="78" y="393.0" font-size="12" xml:space="preserve">    <tspan fill="#b54526">invoke-virtual</tspan> <tspan fill="#64594c">{</tspan><tspan fill="#1e7a72">v0..v3</tspan><tspan fill="#64594c">},</tspan> <tspan fill="#8c6212">Lmitre/Attack;</tspan><tspan fill="#64594c">-&gt;</tspan><tspan fill="#171411">chain</tspan><tspan fill="#64594c">()V</tspan></text>
+    <text x="20" y="415.5" font-size="11.5" fill="#8a7e6e">0x00F0</text><text x="78" y="415.5" font-size="12" xml:space="preserve">    <tspan fill="#b54526">return-void</tspan></text>
+    <text x="20" y="438.0" font-size="11.5" fill="#8a7e6e">0x0100</text><text x="78" y="438.0" font-size="12" xml:space="preserve"><tspan fill="#b54526">.end method</tspan></text>
+    <rect x="171" y="427" width="7" height="13" fill="#b54526" class="cursor"/>
+
+    <!-- Right Pane: Inspector Sections -->
+    <text x="614" y="70" font-size="10.5" font-weight="600" fill="#b54526" letter-spacing="2">// SIGNALS</text>
+    <text x="614" y="96" font-size="10.5" font-weight="600" fill="#8a7e6e" letter-spacing="1">ROLE</text><text x="668" y="96" font-size="11.5" fill="#171411">Senior Cybersecurity Analyst</text>
+    <text x="614" y="119" font-size="10.5" font-weight="600" fill="#8a7e6e" letter-spacing="1">TEAM</text><text x="668" y="119" font-size="11.5" fill="#3b342b">@VESPAS  (UTFPR · SBC)</text>
+    <text x="614" y="142" font-size="10.5" font-weight="600" fill="#8a7e6e" letter-spacing="1">CTF</text><text x="668" y="142" font-size="11.5" fill="#3b342b">THM Top 2% · HTB Uni · DEFCON Q</text>
+
+    <line x1="614" y1="158" x2="956" y2="158" stroke="#dfd6c5" stroke-width="1"/>
+    <text x="614" y="176" font-size="10.5" font-weight="600" fill="#b54526" letter-spacing="2">// PUBLICATIONS &amp; TALKS</text>
+    <text x="614" y="198" font-size="10.5" font-weight="600" fill="#b54526" letter-spacing="1">PAPER</text><text x="668" y="198" font-size="11.5" fill="#3b342b">JISA '25 · Vehicular ML IDS (CNN-LSTM)</text>
+    <text x="614" y="222" font-size="10.5" font-weight="600" fill="#b54526" letter-spacing="1">TALK</text><text x="668" y="222" font-size="11.5" fill="#3b342b">VESPASCon '26 Keynote · 4x Fintech ATO</text>
+
+    <line x1="614" y1="240" x2="956" y2="240" stroke="#dfd6c5" stroke-width="1"/>
+    <text x="614" y="260" font-size="10.5" font-weight="600" fill="#b54526" letter-spacing="2">// CREDENTIALS</text>
+    <rect x="614" y="276" width="79" height="24" rx="4" fill="#fcfaf5" stroke="#d6ccb9" stroke-width="1"/><text x="653.5" y="291.8" font-size="11" font-weight="600" fill="#171411" text-anchor="middle" letter-spacing="0.4">API-RTA</text>
+    <rect x="701" y="276" width="79" height="24" rx="4" fill="#fcfaf5" stroke="#d6ccb9" stroke-width="1"/><text x="740.5" y="291.8" font-size="11" font-weight="600" fill="#171411" text-anchor="middle" letter-spacing="0.4">WEB-RTA</text>
+    <rect x="788" y="276" width="79" height="24" rx="4" fill="#fcfaf5" stroke="#d6ccb9" stroke-width="1"/><text x="827.5" y="291.8" font-size="11" font-weight="600" fill="#171411" text-anchor="middle" letter-spacing="0.4">AD-RTS</text>
+    <rect x="875" y="276" width="79" height="24" rx="4" fill="#fcfaf5" stroke="#d6ccb9" stroke-width="1"/><text x="914.5" y="291.8" font-size="11" font-weight="600" fill="#171411" text-anchor="middle" letter-spacing="0.4">CRT-ID</text>
+    <rect x="614" y="308" width="79" height="24" rx="4" fill="#fcfaf5" stroke="#d6ccb9" stroke-width="1"/><text x="653.5" y="323.8" font-size="11" font-weight="600" fill="#171411" text-anchor="middle" letter-spacing="0.4">CRTA</text>
+    <rect x="701" y="308" width="79" height="24" rx="4" fill="#fcfaf5" stroke="#d6ccb9" stroke-width="1"/><text x="740.5" y="323.8" font-size="11" font-weight="600" fill="#171411" text-anchor="middle" letter-spacing="0.4">MCRTA</text>
+    <rect x="788" y="308" width="79" height="24" rx="4" fill="#fcfaf5" stroke="#d6ccb9" stroke-width="1"/><text x="827.5" y="323.8" font-size="11" font-weight="600" fill="#171411" text-anchor="middle" letter-spacing="0.4">MCBTA</text>
+    <rect x="875" y="308" width="79" height="24" rx="4" fill="#fcfaf5" stroke="#d6ccb9" stroke-width="1"/><text x="914.5" y="323.8" font-size="11" font-weight="600" fill="#171411" text-anchor="middle" letter-spacing="0.4">CMPen</text>
+
+    <line x1="614" y1="352" x2="956" y2="352" stroke="#dfd6c5" stroke-width="1"/>
+    <text x="614" y="372" font-size="10.5" font-weight="600" fill="#b54526" letter-spacing="2">// STACK</text>
+    <text x="614" y="392" font-size="10.5" font-weight="600" fill="#8a7e6e" letter-spacing="1">OFF</text><text x="656" y="392" font-size="11.2" fill="#64594c">Smali · OWASP · AD/Kerberos · C2</text>
+    <text x="614" y="414" font-size="10.5" font-weight="600" fill="#8a7e6e" letter-spacing="1">DEV</text><text x="656" y="414" font-size="11.2" fill="#64594c">Python · C/C++ · Kotlin · Bash · PS1</text>
+    <text x="614" y="436" font-size="10.5" font-weight="600" fill="#8a7e6e" letter-spacing="1">OPS</text><text x="656" y="436" font-size="11.2" fill="#64594c">AWS · Entra ID · PyTorch · SIEM/XDR</text>
+
+    <!-- Bottom Status Bar -->
+    <rect y="466" width="980" height="34" fill="#ebe4d6"/>
+    <line x1="0" y1="465.5" x2="980" y2="465.5" stroke="#d6ccb9" stroke-width="1"/>
+
+    <circle cx="22" cy="483" r="3.5" fill="#22784f"/>
+    <text x="34" y="487" font-size="10.8" fill="#64594c" letter-spacing="1.1">DECOMPILED DURING THREAT EMULATION</text>
+    <text x="960" y="487" font-size="10.8" fill="#98361b" text-anchor="end" letter-spacing="1.2">CODE MAY SELF-MUTATE  //  0xDEAD →</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="979" height="499" rx="12" fill="none" stroke="#d6ccb9" stroke-width="1"/>
+</svg>
